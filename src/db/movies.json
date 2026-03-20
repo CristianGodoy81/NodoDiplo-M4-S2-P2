@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "The Shining",
+    "image": "/img/imagen_01.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Parasite",
+    "image": "/img/imagen_02.jpg"
+  },
+  {
+    "id": 3,
+    "title": "The Substance",
+    "image": "/img/imagen_03.jpg"
+  },
+  {
+    "id": 4,
+    "title": "Clockwork Orange",
+    "image": "/img/imagen_04.jpg"
+  },
+  {
+    "id": 5,
+    "title": "Perfect Days",
+    "image": "/img/imagen_05.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Esperando la Carroza",
+    "image": "/img/imagen_06.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Old Boy",
+    "image": "/img/imagen_07.jpg"
+  },
+  {
+    "id": 8,
+    "title": "2001: a space odyssey",
+    "image": "/img/imagen_08.jpg"
+  },
+  {
+    "id": 9,
+    "title": "El Angel",
+    "image": "/img/imagen_09.jpg"
+  },
+  {
+    "id": 10,
+    "title": "El Clan",
+    "image": "/img/imagen_10.jpg"
+  },
+  {
+    "id": 11,
+    "title": "Eyes Wide Shut",
+    "image": "/img/imagen_11.jpg"
+  },
+  {
+    "id": 12,
+    "title": "Monster",
+    "image": "/img/imagen_12.jpg"
+  }
+]
